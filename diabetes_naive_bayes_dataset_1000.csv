@@ -1,0 +1,1001 @@
+Age Group,BMI Category,Physical Activity,Family History,Diet Type,Blood Pressure Level,Stress,Diabetes Risk
+Old,Obese,High,Yes,Balanced,High,Yes,Yes
+Old,Normal,Medium,No,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,Yes,High Fat,Normal,No,Yes
+Middle-aged,Normal,High,No,High Sugar,Normal,Yes,No
+Old,Overweight,Low,No,High Sugar,High,No,Yes
+Old,Normal,High,No,Balanced,High,No,No
+Middle-aged,Overweight,Medium,No,High Fat,High,No,Yes
+Young,Normal,Medium,Yes,High Fat,Low,Yes,No
+Old,Normal,Low,Yes,High Sugar,High,No,Yes
+Young,Normal,Medium,No,Balanced,High,No,No
+Old,Overweight,Low,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Medium,No,High Sugar,Normal,No,No
+Old,Normal,High,No,High Fat,High,Yes,Yes
+Young,Normal,Low,No,High Sugar,Normal,Yes,No
+Young,Overweight,High,No,High Fat,High,Yes,No
+Young,Overweight,Low,No,Balanced,Low,No,No
+Middle-aged,Obese,Medium,Yes,High Fat,Normal,Yes,Yes
+Young,Overweight,Low,No,Balanced,High,No,No
+Old,Obese,High,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,High,Yes,High Sugar,High,Yes,Yes
+Young,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Old,Obese,High,No,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,Yes,High Fat,High,No,Yes
+Middle-aged,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Old,Overweight,Medium,No,Balanced,Normal,Yes,Yes
+Old,Overweight,Low,Yes,High Fat,High,No,Yes
+Young,Overweight,Low,No,Balanced,Low,Yes,No
+Middle-aged,Obese,Medium,Yes,Balanced,High,Yes,Yes
+Young,Normal,Medium,Yes,Balanced,Normal,Yes,No
+Young,Normal,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,No,High Sugar,High,No,Yes
+Young,Obese,Low,Yes,High Sugar,Low,Yes,Yes
+Young,Overweight,High,No,Balanced,Normal,No,No
+Old,Normal,High,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,High,Yes,Balanced,Low,Yes,No
+Young,Overweight,Low,No,High Sugar,Normal,No,No
+Old,Overweight,High,Yes,Balanced,High,No,Yes
+Middle-aged,Normal,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Normal,Low,No,High Sugar,High,No,Yes
+Old,Normal,Medium,Yes,High Sugar,Normal,Yes,Yes
+Old,Normal,Medium,No,Balanced,Low,No,No
+Young,Normal,Low,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Obese,Medium,No,Balanced,High,No,Yes
+Middle-aged,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Old,Obese,Medium,No,Balanced,High,No,Yes
+Young,Obese,Low,No,High Sugar,Low,No,No
+Young,Obese,Medium,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,Balanced,Low,Yes,Yes
+Old,Normal,High,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,Medium,No,Balanced,Normal,Yes,No
+Young,Obese,Low,No,Balanced,High,Yes,Yes
+Young,Normal,Low,No,High Sugar,Low,Yes,No
+Young,Overweight,Medium,No,Balanced,Low,Yes,No
+Middle-aged,Normal,Medium,Yes,High Fat,Low,Yes,Yes
+Young,Obese,Medium,No,High Fat,Low,Yes,No
+Middle-aged,Normal,High,No,High Fat,Normal,Yes,No
+Middle-aged,Obese,Medium,Yes,High Sugar,Normal,Yes,Yes
+Young,Obese,Low,Yes,Balanced,High,No,Yes
+Middle-aged,Normal,High,Yes,High Sugar,High,Yes,Yes
+Young,Obese,Low,No,Balanced,Normal,Yes,Yes
+Middle-aged,Obese,Low,No,Balanced,Normal,Yes,Yes
+Old,Normal,Medium,No,Balanced,Normal,Yes,No
+Young,Obese,Medium,Yes,High Fat,High,No,Yes
+Old,Obese,Low,No,High Sugar,High,No,Yes
+Middle-aged,Obese,Medium,No,High Fat,Low,No,No
+Middle-aged,Overweight,Low,No,High Sugar,Normal,Yes,Yes
+Middle-aged,Obese,Medium,No,High Sugar,Normal,No,Yes
+Middle-aged,Overweight,High,No,High Fat,Normal,No,No
+Old,Obese,Medium,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,No,Balanced,Normal,Yes,No
+Middle-aged,Obese,Medium,Yes,High Fat,High,No,Yes
+Young,Normal,High,No,High Sugar,High,No,No
+Middle-aged,Normal,High,Yes,High Fat,Low,Yes,No
+Old,Overweight,Medium,No,High Sugar,Normal,No,Yes
+Old,Normal,Low,Yes,High Fat,Low,No,Yes
+Young,Normal,Low,Yes,High Fat,High,No,Yes
+Old,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Obese,Low,Yes,Balanced,High,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Fat,Normal,Yes,Yes
+Old,Overweight,Low,No,High Sugar,High,No,Yes
+Middle-aged,Overweight,Medium,Yes,High Fat,Low,No,Yes
+Old,Obese,High,No,Balanced,High,Yes,Yes
+Old,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Middle-aged,Normal,Medium,No,High Sugar,Normal,No,No
+Old,Normal,Medium,Yes,Balanced,High,Yes,Yes
+Young,Normal,Low,No,High Sugar,Low,Yes,No
+Young,Overweight,High,No,High Fat,Low,No,No
+Young,Obese,High,No,High Fat,Normal,Yes,No
+Middle-aged,Overweight,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Obese,High,Yes,Balanced,Low,Yes,No
+Young,Overweight,Medium,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,High,No,High Sugar,High,No,No
+Young,Obese,Medium,No,High Fat,High,No,Yes
+Middle-aged,Overweight,Low,Yes,High Sugar,High,No,Yes
+Middle-aged,Obese,Medium,No,High Fat,Low,Yes,Yes
+Old,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Old,Normal,High,Yes,High Sugar,Low,No,No
+Young,Normal,High,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,High,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Low,Yes,High Fat,Normal,No,Yes
+Middle-aged,Obese,Low,No,High Fat,Normal,Yes,Yes
+Old,Normal,Low,Yes,Balanced,Normal,Yes,Yes
+Old,Overweight,High,No,High Fat,Low,No,No
+Young,Normal,Low,No,High Sugar,Normal,No,No
+Old,Obese,Medium,No,High Sugar,Normal,Yes,Yes
+Old,Normal,Low,No,Balanced,Low,Yes,No
+Young,Overweight,High,Yes,High Fat,Normal,No,No
+Middle-aged,Normal,Medium,No,High Fat,Low,Yes,No
+Young,Normal,High,No,Balanced,High,No,No
+Old,Normal,High,No,Balanced,Low,No,No
+Old,Normal,High,No,Balanced,High,No,No
+Old,Normal,Low,Yes,High Fat,Normal,No,Yes
+Old,Obese,Medium,No,Balanced,Low,Yes,Yes
+Old,Normal,High,Yes,Balanced,High,Yes,Yes
+Old,Obese,High,No,High Fat,High,No,Yes
+Young,Overweight,Medium,Yes,High Fat,Normal,Yes,Yes
+Old,Overweight,High,Yes,High Sugar,High,Yes,Yes
+Old,Normal,High,Yes,High Fat,High,No,Yes
+Young,Obese,High,Yes,Balanced,High,No,Yes
+Old,Obese,High,No,High Sugar,Normal,Yes,Yes
+Old,Normal,Medium,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Normal,Low,No,High Fat,Normal,No,No
+Middle-aged,Normal,Medium,No,High Fat,Normal,Yes,No
+Middle-aged,Obese,High,No,High Fat,High,No,Yes
+Middle-aged,Normal,High,No,Balanced,Normal,No,No
+Middle-aged,Overweight,Medium,No,High Fat,Normal,Yes,Yes
+Middle-aged,Obese,Medium,No,High Sugar,Low,Yes,Yes
+Middle-aged,Overweight,High,Yes,High Fat,Normal,No,Yes
+Young,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Old,Obese,Low,Yes,Balanced,High,No,Yes
+Young,Normal,Medium,No,High Fat,Low,No,No
+Old,Overweight,Medium,Yes,High Fat,Low,No,Yes
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Young,Normal,Medium,No,Balanced,High,No,No
+Old,Normal,Low,No,High Fat,High,No,Yes
+Young,Normal,Medium,Yes,Balanced,Low,Yes,No
+Old,Overweight,High,Yes,High Sugar,Low,No,Yes
+Old,Obese,Low,Yes,High Fat,High,Yes,Yes
+Old,Overweight,High,Yes,Balanced,High,No,Yes
+Young,Overweight,High,Yes,High Sugar,High,Yes,Yes
+Young,Overweight,Medium,Yes,High Fat,Low,No,No
+Old,Obese,High,No,Balanced,High,Yes,Yes
+Old,Normal,Low,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Normal,High,Yes,High Sugar,Low,No,No
+Young,Overweight,High,Yes,High Fat,Normal,Yes,Yes
+Old,Overweight,Low,No,Balanced,Low,No,No
+Young,Obese,Low,No,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,Medium,No,Balanced,Low,Yes,No
+Old,Normal,Low,Yes,High Fat,Low,No,Yes
+Old,Obese,Medium,No,High Sugar,High,No,Yes
+Young,Overweight,High,No,High Fat,High,Yes,No
+Old,Overweight,High,No,Balanced,Low,No,No
+Young,Obese,High,Yes,High Fat,Normal,No,Yes
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,Yes,Yes
+Young,Normal,Medium,Yes,High Fat,High,Yes,Yes
+Old,Obese,Medium,Yes,High Fat,High,No,Yes
+Old,Overweight,Medium,No,Balanced,Low,Yes,No
+Young,Normal,Low,Yes,Balanced,Low,No,No
+Middle-aged,Obese,High,No,High Sugar,Low,No,No
+Middle-aged,Overweight,Low,Yes,High Fat,Normal,No,Yes
+Middle-aged,Overweight,Medium,No,High Sugar,Normal,No,No
+Young,Obese,Medium,Yes,Balanced,Normal,No,Yes
+Old,Normal,Medium,No,High Sugar,Normal,No,No
+Middle-aged,Obese,Medium,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,Balanced,Normal,Yes,Yes
+Old,Overweight,Medium,No,Balanced,Normal,Yes,Yes
+Young,Obese,Low,No,High Sugar,High,Yes,Yes
+Young,Normal,Medium,No,Balanced,Low,No,No
+Young,Obese,Low,No,High Sugar,High,No,Yes
+Middle-aged,Obese,Medium,Yes,Balanced,Low,No,Yes
+Old,Obese,Medium,Yes,High Fat,Low,No,Yes
+Young,Overweight,Medium,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Obese,Low,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Old,Overweight,High,No,Balanced,Normal,No,No
+Middle-aged,Obese,Low,Yes,Balanced,Normal,No,Yes
+Middle-aged,Obese,Low,Yes,Balanced,High,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,Normal,Yes,Yes
+Middle-aged,Overweight,Low,Yes,High Fat,Low,No,Yes
+Middle-aged,Normal,Low,No,High Sugar,Normal,Yes,Yes
+Middle-aged,Obese,High,No,Balanced,High,No,No
+Young,Overweight,Low,No,Balanced,Normal,Yes,No
+Young,Obese,Low,No,High Fat,Low,Yes,Yes
+Young,Normal,Low,No,High Sugar,Low,No,No
+Middle-aged,Overweight,Medium,No,High Sugar,Low,Yes,No
+Old,Obese,High,No,High Sugar,High,Yes,Yes
+Old,Obese,High,No,Balanced,Normal,No,No
+Middle-aged,Overweight,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,High,No,Yes
+Middle-aged,Overweight,High,Yes,Balanced,Normal,Yes,Yes
+Old,Overweight,Low,Yes,Balanced,Low,No,Yes
+Young,Obese,Low,Yes,Balanced,High,No,Yes
+Old,Obese,Medium,No,High Sugar,Low,No,Yes
+Old,Normal,Low,No,High Sugar,High,No,Yes
+Middle-aged,Normal,Medium,No,Balanced,Normal,Yes,No
+Young,Normal,Low,No,High Sugar,Normal,No,No
+Old,Overweight,Medium,No,Balanced,Normal,Yes,Yes
+Old,Obese,Low,Yes,High Fat,Normal,No,Yes
+Young,Obese,High,Yes,High Sugar,High,No,Yes
+Young,Overweight,High,Yes,Balanced,Normal,No,No
+Old,Overweight,High,Yes,Balanced,High,Yes,Yes
+Young,Obese,High,No,High Fat,Low,No,No
+Middle-aged,Overweight,Medium,Yes,Balanced,Low,Yes,Yes
+Old,Obese,Medium,No,High Fat,High,Yes,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,Low,No,High Sugar,Normal,Yes,Yes
+Old,Obese,High,No,High Fat,Low,Yes,Yes
+Young,Overweight,High,No,Balanced,High,Yes,No
+Young,Overweight,Medium,No,High Sugar,High,No,No
+Old,Normal,Medium,No,Balanced,Low,No,No
+Middle-aged,Normal,High,No,High Fat,Normal,Yes,No
+Middle-aged,Normal,Low,Yes,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,High Sugar,High,No,Yes
+Young,Normal,Medium,No,Balanced,High,Yes,No
+Old,Normal,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Low,No,High Sugar,High,No,Yes
+Middle-aged,Normal,Low,No,Balanced,Low,No,No
+Old,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,Low,No,High Sugar,Normal,Yes,Yes
+Young,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Old,Overweight,High,No,Balanced,Normal,No,No
+Old,Overweight,Low,Yes,Balanced,High,Yes,Yes
+Old,Obese,Low,Yes,High Fat,High,No,Yes
+Middle-aged,Overweight,Low,Yes,High Fat,High,No,Yes
+Old,Normal,High,Yes,High Fat,Low,No,No
+Young,Obese,Low,Yes,Balanced,Low,Yes,Yes
+Old,Obese,Medium,No,High Sugar,High,No,Yes
+Middle-aged,Overweight,High,No,Balanced,High,No,No
+Old,Obese,Low,No,High Fat,Low,Yes,Yes
+Young,Obese,High,No,High Sugar,Normal,No,No
+Middle-aged,Normal,High,No,High Sugar,Low,No,No
+Young,Obese,Medium,Yes,High Sugar,Normal,Yes,Yes
+Old,Normal,Low,No,High Sugar,High,Yes,Yes
+Middle-aged,Obese,Medium,No,Balanced,Low,No,No
+Middle-aged,Overweight,High,No,High Fat,Normal,No,No
+Young,Overweight,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,Yes,High Sugar,Low,No,Yes
+Middle-aged,Normal,Low,No,High Fat,High,No,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,High,No,Yes
+Old,Overweight,High,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Overweight,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Obese,Medium,No,High Sugar,Low,Yes,Yes
+Middle-aged,Obese,High,No,Balanced,Low,Yes,No
+Old,Overweight,Low,Yes,High Sugar,High,No,Yes
+Middle-aged,Obese,Low,No,High Sugar,Low,Yes,Yes
+Young,Normal,Low,No,Balanced,Low,No,No
+Old,Obese,High,No,Balanced,Normal,No,No
+Old,Obese,Low,No,High Sugar,Normal,No,Yes
+Old,Normal,High,Yes,High Sugar,Normal,No,Yes
+Young,Obese,Low,Yes,High Fat,Low,No,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,Low,No,Yes
+Old,Overweight,Medium,Yes,Balanced,High,Yes,Yes
+Middle-aged,Normal,High,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,High,Yes,High Sugar,High,No,Yes
+Young,Obese,Medium,No,Balanced,Normal,Yes,No
+Young,Obese,High,No,High Sugar,High,Yes,Yes
+Young,Overweight,Low,No,Balanced,High,Yes,Yes
+Young,Overweight,Medium,No,Balanced,Low,No,No
+Young,Obese,Medium,Yes,High Sugar,High,No,Yes
+Young,Overweight,Low,Yes,High Fat,Low,No,Yes
+Young,Normal,Low,No,High Fat,High,No,No
+Middle-aged,Overweight,Low,Yes,Balanced,High,Yes,Yes
+Middle-aged,Overweight,High,Yes,Balanced,Normal,No,No
+Young,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Medium,No,High Sugar,High,No,Yes
+Old,Overweight,Medium,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Obese,Low,No,High Fat,Normal,No,Yes
+Young,Normal,High,No,High Fat,Normal,Yes,No
+Young,Normal,Low,No,High Fat,Low,Yes,No
+Old,Normal,Medium,Yes,High Fat,Normal,No,Yes
+Old,Overweight,Low,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Medium,No,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,No,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,Low,Yes,Balanced,Low,No,Yes
+Young,Overweight,Medium,Yes,High Fat,Low,No,No
+Young,Obese,Medium,Yes,Balanced,High,No,Yes
+Young,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,High Fat,High,No,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,High,No,Yes
+Middle-aged,Obese,Medium,No,Balanced,Normal,No,No
+Middle-aged,Normal,High,Yes,High Sugar,Low,Yes,No
+Young,Normal,Medium,Yes,Balanced,Normal,Yes,No
+Middle-aged,Obese,High,Yes,High Fat,Normal,Yes,Yes
+Old,Normal,High,No,Balanced,Normal,No,No
+Old,Overweight,Low,No,Balanced,High,Yes,Yes
+Old,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,Medium,No,High Fat,Low,No,No
+Young,Normal,High,No,High Fat,High,Yes,No
+Old,Obese,Low,Yes,Balanced,Low,No,Yes
+Young,Obese,High,Yes,Balanced,High,Yes,Yes
+Old,Normal,Medium,No,High Fat,High,Yes,Yes
+Young,Obese,High,No,Balanced,High,Yes,No
+Young,Normal,Low,No,High Sugar,High,No,No
+Old,Normal,Medium,Yes,Balanced,Low,No,No
+Young,Obese,Low,Yes,High Sugar,Low,Yes,Yes
+Old,Obese,Low,No,High Fat,Low,Yes,Yes
+Young,Obese,High,Yes,Balanced,High,No,Yes
+Middle-aged,Overweight,High,Yes,High Sugar,Low,No,No
+Middle-aged,Obese,High,No,High Fat,Normal,Yes,Yes
+Middle-aged,Normal,Medium,No,High Sugar,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,Balanced,Low,No,Yes
+Young,Obese,Medium,No,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,Low,No,No
+Old,Normal,High,Yes,Balanced,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,High Fat,Low,No,Yes
+Middle-aged,Overweight,High,No,High Fat,Normal,Yes,No
+Old,Normal,High,Yes,Balanced,Normal,Yes,Yes
+Young,Normal,Low,No,Balanced,High,Yes,No
+Middle-aged,Obese,Low,Yes,Balanced,High,No,Yes
+Middle-aged,Overweight,Medium,No,Balanced,Low,No,No
+Young,Overweight,Low,Yes,Balanced,Low,No,No
+Young,Normal,Low,No,Balanced,Normal,No,No
+Young,Overweight,Low,No,Balanced,Normal,Yes,No
+Middle-aged,Normal,High,No,High Fat,High,Yes,No
+Young,Overweight,High,No,High Sugar,Low,Yes,No
+Middle-aged,Overweight,High,No,High Fat,Low,No,No
+Old,Normal,High,No,High Sugar,Low,Yes,No
+Old,Normal,High,Yes,Balanced,Low,No,No
+Middle-aged,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Middle-aged,Normal,Medium,No,High Sugar,Low,Yes,No
+Middle-aged,Obese,Low,No,Balanced,Normal,Yes,Yes
+Middle-aged,Overweight,Medium,No,Balanced,Low,No,No
+Young,Obese,Medium,No,High Fat,Normal,No,No
+Middle-aged,Normal,Low,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,High,No,Balanced,Normal,No,No
+Young,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Obese,High,Yes,High Fat,High,No,Yes
+Middle-aged,Obese,High,Yes,Balanced,Normal,Yes,Yes
+Middle-aged,Obese,Medium,No,High Fat,High,Yes,Yes
+Young,Normal,Medium,No,Balanced,High,Yes,No
+Middle-aged,Normal,Low,No,High Sugar,Low,Yes,No
+Young,Normal,High,Yes,High Fat,Normal,No,No
+Old,Normal,Low,No,High Fat,Low,Yes,Yes
+Old,Normal,Medium,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,Medium,No,High Fat,High,Yes,Yes
+Old,Normal,Low,Yes,Balanced,High,No,Yes
+Old,Overweight,High,Yes,High Fat,High,No,Yes
+Old,Obese,High,No,High Sugar,High,No,Yes
+Old,Normal,Medium,Yes,High Fat,Low,Yes,Yes
+Young,Normal,Low,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,High,Yes,High Fat,Low,No,No
+Old,Obese,High,Yes,Balanced,High,Yes,Yes
+Young,Normal,Low,No,High Fat,High,Yes,Yes
+Middle-aged,Obese,Low,No,High Sugar,Normal,Yes,Yes
+Middle-aged,Obese,Low,No,Balanced,Low,No,No
+Middle-aged,Overweight,High,Yes,Balanced,High,Yes,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Low,Yes,Yes
+Young,Obese,Low,No,Balanced,Normal,Yes,Yes
+Young,Overweight,High,No,High Fat,High,No,No
+Old,Overweight,High,No,Balanced,Normal,No,No
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Normal,High,No,High Fat,High,No,No
+Middle-aged,Normal,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Fat,Low,No,Yes
+Old,Normal,Medium,No,Balanced,High,No,No
+Old,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Young,Normal,High,No,High Sugar,Low,No,No
+Middle-aged,Normal,Medium,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Obese,Medium,Yes,Balanced,Low,No,Yes
+Young,Obese,Low,No,High Sugar,High,Yes,Yes
+Old,Overweight,Medium,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,Low,No,Balanced,Low,Yes,No
+Old,Normal,Medium,Yes,High Sugar,High,No,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Young,Obese,Low,No,High Fat,Normal,No,Yes
+Middle-aged,Overweight,Low,No,Balanced,Normal,Yes,Yes
+Old,Overweight,High,Yes,High Fat,High,Yes,Yes
+Middle-aged,Normal,Medium,No,High Fat,High,Yes,Yes
+Young,Overweight,High,No,Balanced,Low,No,No
+Young,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Obese,High,Yes,Balanced,Normal,Yes,Yes
+Young,Overweight,Medium,Yes,High Sugar,Normal,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Young,Obese,Medium,No,High Fat,Low,Yes,No
+Middle-aged,Overweight,Medium,Yes,Balanced,Normal,No,Yes
+Old,Normal,High,Yes,Balanced,Normal,Yes,Yes
+Old,Normal,Low,No,High Sugar,High,No,Yes
+Middle-aged,Overweight,Low,No,High Fat,Low,No,No
+Old,Normal,Medium,No,Balanced,Normal,No,No
+Middle-aged,Obese,High,Yes,Balanced,Low,Yes,Yes
+Young,Overweight,High,No,Balanced,Low,No,No
+Old,Obese,High,No,High Fat,Normal,No,Yes
+Young,Normal,High,Yes,High Fat,Low,No,No
+Middle-aged,Obese,Low,Yes,Balanced,Low,No,Yes
+Old,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Young,Overweight,Low,Yes,High Fat,Low,No,Yes
+Old,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Old,Obese,High,No,High Sugar,Normal,No,Yes
+Young,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Old,Normal,Low,Yes,High Fat,Low,Yes,Yes
+Young,Overweight,High,No,High Sugar,Normal,Yes,No
+Middle-aged,Normal,Medium,No,High Fat,High,No,No
+Young,Overweight,Low,Yes,High Fat,High,No,Yes
+Old,Normal,High,Yes,High Fat,Low,Yes,Yes
+Young,Obese,Low,No,High Sugar,Normal,Yes,Yes
+Old,Normal,High,No,High Sugar,High,Yes,Yes
+Old,Obese,High,Yes,Balanced,Low,No,Yes
+Old,Obese,High,No,High Sugar,High,No,Yes
+Young,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Young,Overweight,Medium,Yes,High Fat,Low,No,No
+Young,Normal,Low,Yes,High Sugar,High,Yes,Yes
+Old,Normal,Low,No,High Sugar,Normal,Yes,Yes
+Middle-aged,Overweight,Low,Yes,High Fat,High,No,Yes
+Middle-aged,Obese,Low,No,High Sugar,Low,No,Yes
+Old,Obese,Medium,Yes,High Sugar,High,Yes,Yes
+Young,Normal,Medium,No,High Sugar,High,Yes,No
+Old,Normal,High,No,High Fat,Normal,No,No
+Old,Normal,High,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Normal,High,Yes,High Fat,Normal,Yes,Yes
+Old,Overweight,High,No,High Sugar,Normal,Yes,Yes
+Young,Normal,Medium,No,Balanced,Low,Yes,No
+Young,Overweight,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Overweight,Low,No,High Fat,Low,Yes,No
+Old,Obese,Low,Yes,High Fat,Low,No,Yes
+Old,Obese,High,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,High,No,Yes
+Old,Obese,Low,No,Balanced,High,Yes,Yes
+Middle-aged,Obese,High,No,Balanced,High,No,No
+Middle-aged,Obese,High,Yes,High Sugar,High,Yes,Yes
+Young,Overweight,High,No,High Fat,High,No,No
+Middle-aged,Obese,High,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Overweight,High,Yes,Balanced,Normal,Yes,Yes
+Old,Normal,Medium,Yes,High Sugar,High,No,Yes
+Old,Normal,Medium,No,High Fat,Low,Yes,No
+Middle-aged,Normal,Low,Yes,High Sugar,Normal,Yes,Yes
+Young,Overweight,Medium,No,High Sugar,Low,No,No
+Young,Normal,Low,No,High Sugar,High,No,No
+Young,Overweight,Low,No,High Fat,Low,Yes,No
+Young,Overweight,Medium,No,Balanced,Low,No,No
+Middle-aged,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Normal,Low,Yes,Balanced,Low,No,Yes
+Old,Obese,High,Yes,High Sugar,Low,No,Yes
+Middle-aged,Normal,Low,Yes,Balanced,Normal,No,Yes
+Young,Obese,Low,Yes,High Sugar,Normal,No,Yes
+Young,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Young,Overweight,Low,No,High Fat,Low,Yes,No
+Young,Obese,High,Yes,High Fat,High,Yes,Yes
+Old,Obese,Low,No,Balanced,High,No,Yes
+Old,Normal,High,No,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,No,High Sugar,Low,Yes,No
+Old,Obese,High,No,High Sugar,Low,No,No
+Young,Overweight,Medium,No,High Fat,High,No,No
+Old,Overweight,High,No,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Low,Yes,Balanced,Low,Yes,Yes
+Old,Overweight,High,No,High Fat,Normal,No,No
+Old,Obese,Medium,Yes,Balanced,Low,No,Yes
+Young,Overweight,Medium,No,High Fat,Normal,No,No
+Old,Obese,Low,No,High Fat,Normal,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,Normal,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,Low,No,Yes
+Young,Overweight,Medium,Yes,High Sugar,Normal,Yes,Yes
+Old,Obese,Low,Yes,High Fat,Low,No,Yes
+Middle-aged,Normal,Medium,No,Balanced,High,No,No
+Young,Overweight,Medium,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Obese,Low,Yes,High Sugar,Normal,Yes,Yes
+Young,Overweight,Medium,Yes,Balanced,Low,Yes,No
+Middle-aged,Normal,High,Yes,Balanced,Low,Yes,No
+Middle-aged,Overweight,Low,Yes,Balanced,High,Yes,Yes
+Young,Overweight,Medium,No,Balanced,High,No,No
+Young,Obese,Low,Yes,High Sugar,Normal,No,Yes
+Old,Normal,Low,Yes,High Fat,Low,No,Yes
+Young,Overweight,Low,Yes,High Sugar,Low,Yes,Yes
+Young,Overweight,High,Yes,High Sugar,Low,No,No
+Old,Overweight,Low,No,Balanced,Normal,No,Yes
+Young,Overweight,Low,No,High Sugar,Normal,No,No
+Middle-aged,Obese,Low,Yes,High Fat,High,No,Yes
+Old,Obese,Low,No,Balanced,Low,Yes,Yes
+Old,Overweight,High,Yes,High Sugar,High,No,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Medium,Yes,High Sugar,Low,No,Yes
+Middle-aged,Normal,High,No,Balanced,High,Yes,No
+Old,Obese,Low,Yes,High Sugar,High,No,Yes
+Young,Normal,High,No,High Sugar,High,No,No
+Middle-aged,Obese,Low,Yes,Balanced,Low,No,Yes
+Middle-aged,Obese,Low,No,High Fat,High,No,Yes
+Middle-aged,Obese,High,No,High Fat,Normal,Yes,Yes
+Middle-aged,Obese,Medium,No,High Sugar,Low,No,No
+Young,Overweight,Low,No,High Fat,Low,Yes,No
+Middle-aged,Overweight,High,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Obese,High,Yes,High Sugar,High,Yes,Yes
+Young,Normal,Medium,No,Balanced,High,No,No
+Young,Obese,High,Yes,High Fat,Normal,Yes,Yes
+Old,Obese,High,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,High,Yes,High Fat,Normal,No,Yes
+Middle-aged,Obese,High,No,High Fat,Normal,No,No
+Young,Obese,High,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Obese,Medium,No,High Fat,High,Yes,Yes
+Young,Obese,High,No,Balanced,High,No,No
+Middle-aged,Obese,Medium,Yes,High Fat,High,No,Yes
+Young,Overweight,High,No,High Fat,Low,No,No
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Young,Overweight,High,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Medium,Yes,High Sugar,Normal,Yes,Yes
+Old,Overweight,Low,No,Balanced,Normal,Yes,Yes
+Middle-aged,Obese,Low,No,Balanced,Normal,No,Yes
+Old,Obese,Medium,No,High Sugar,High,Yes,Yes
+Young,Overweight,Medium,Yes,Balanced,High,No,Yes
+Young,Overweight,Medium,No,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Medium,No,High Sugar,Low,Yes,No
+Old,Obese,Low,Yes,Balanced,Low,No,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,Medium,No,High Fat,High,Yes,Yes
+Young,Obese,Medium,No,Balanced,High,No,No
+Young,Normal,Medium,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,Balanced,High,Yes,Yes
+Middle-aged,Obese,High,No,Balanced,Low,Yes,No
+Middle-aged,Normal,High,Yes,High Sugar,Low,Yes,No
+Young,Normal,Medium,Yes,Balanced,Low,No,No
+Old,Obese,Medium,No,High Sugar,Low,No,Yes
+Young,Obese,High,No,High Sugar,Low,Yes,No
+Young,Obese,Low,No,Balanced,High,Yes,Yes
+Young,Normal,Low,Yes,High Fat,Low,No,No
+Young,Overweight,High,Yes,High Sugar,Normal,No,No
+Young,Overweight,High,No,High Sugar,Low,Yes,No
+Old,Normal,High,No,High Fat,Normal,Yes,No
+Young,Overweight,Medium,No,High Sugar,Low,No,No
+Old,Overweight,Medium,Yes,High Fat,Low,No,Yes
+Young,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,Normal,No,Yes
+Young,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Medium,No,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Young,Overweight,Low,Yes,High Sugar,Low,No,Yes
+Old,Overweight,Low,Yes,High Sugar,Normal,No,Yes
+Old,Normal,Medium,Yes,High Sugar,High,No,Yes
+Middle-aged,Obese,High,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,High,Yes,Yes
+Old,Normal,Low,No,High Sugar,Normal,No,Yes
+Young,Obese,Medium,No,High Fat,Normal,No,No
+Middle-aged,Overweight,Low,Yes,High Fat,High,No,Yes
+Middle-aged,Overweight,Medium,Yes,Balanced,High,Yes,Yes
+Young,Normal,Low,No,High Sugar,Low,No,No
+Middle-aged,Obese,Low,No,High Fat,Normal,No,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Normal,No,Yes
+Young,Obese,Medium,No,High Sugar,Low,No,No
+Young,Normal,High,Yes,High Sugar,High,No,No
+Young,Obese,Low,No,High Sugar,Low,No,No
+Middle-aged,Normal,Low,No,Balanced,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,Balanced,Low,No,No
+Young,Normal,Medium,No,High Fat,Low,No,No
+Old,Normal,Low,No,High Fat,High,No,Yes
+Old,Overweight,Low,Yes,Balanced,Low,No,Yes
+Middle-aged,Obese,High,No,High Fat,Normal,No,No
+Young,Normal,High,Yes,Balanced,High,Yes,No
+Young,Overweight,Low,No,High Sugar,Normal,No,No
+Old,Normal,High,No,High Sugar,High,No,No
+Young,Normal,High,Yes,High Fat,Normal,Yes,No
+Old,Normal,High,No,High Fat,High,No,No
+Young,Obese,Medium,Yes,High Fat,Low,No,Yes
+Middle-aged,Obese,Medium,No,High Fat,Normal,Yes,Yes
+Young,Overweight,High,Yes,High Fat,Low,No,No
+Middle-aged,Obese,Low,No,Balanced,Low,No,No
+Middle-aged,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,Balanced,Low,No,No
+Middle-aged,Normal,Low,Yes,High Fat,Normal,No,Yes
+Young,Overweight,Low,Yes,High Sugar,Normal,No,Yes
+Old,Overweight,Low,Yes,High Sugar,High,No,Yes
+Young,Obese,Low,Yes,High Fat,Low,No,Yes
+Young,Normal,Medium,No,Balanced,Normal,No,No
+Old,Normal,High,No,High Sugar,High,No,No
+Middle-aged,Normal,Low,Yes,High Fat,High,Yes,Yes
+Old,Obese,Low,No,High Sugar,Low,No,Yes
+Old,Overweight,Low,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Obese,Medium,No,High Sugar,Low,Yes,Yes
+Young,Overweight,High,No,High Fat,Low,Yes,No
+Young,Obese,Medium,No,Balanced,High,Yes,Yes
+Middle-aged,Normal,Low,Yes,Balanced,High,Yes,Yes
+Old,Obese,High,Yes,High Sugar,Low,No,Yes
+Old,Normal,High,Yes,Balanced,Normal,Yes,Yes
+Young,Overweight,High,No,High Sugar,High,Yes,No
+Old,Obese,High,No,Balanced,High,Yes,Yes
+Middle-aged,Overweight,Medium,No,Balanced,Normal,No,No
+Young,Obese,Medium,Yes,High Sugar,Normal,No,Yes
+Young,Obese,Low,No,High Fat,Normal,No,Yes
+Middle-aged,Normal,High,No,High Sugar,Low,Yes,No
+Young,Normal,Low,No,High Sugar,High,Yes,Yes
+Young,Obese,High,No,High Sugar,High,No,No
+Middle-aged,Obese,Low,No,Balanced,Normal,No,Yes
+Middle-aged,Overweight,Low,No,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,High,No,High Fat,Low,Yes,No
+Old,Overweight,Medium,Yes,Balanced,Low,Yes,Yes
+Old,Obese,Medium,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Medium,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Obese,Medium,No,Balanced,Low,Yes,No
+Young,Obese,Medium,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,Low,Yes,Yes
+Old,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Young,Normal,High,Yes,High Sugar,Low,Yes,No
+Middle-aged,Obese,Low,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Normal,High,No,Balanced,High,Yes,No
+Young,Normal,Low,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,Low,No,Balanced,High,Yes,Yes
+Old,Overweight,Low,Yes,High Sugar,Low,No,Yes
+Old,Obese,Medium,Yes,Balanced,High,Yes,Yes
+Young,Overweight,High,Yes,Balanced,Normal,Yes,No
+Middle-aged,Overweight,Medium,No,High Fat,Normal,Yes,Yes
+Old,Obese,High,No,High Fat,Normal,No,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,Low,Yes,Yes
+Young,Obese,Medium,Yes,High Fat,Low,No,Yes
+Middle-aged,Obese,High,No,High Fat,High,No,Yes
+Old,Normal,Low,No,High Sugar,High,No,Yes
+Middle-aged,Obese,High,Yes,Balanced,Low,Yes,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,High,No,Yes
+Old,Overweight,High,Yes,High Fat,Low,Yes,Yes
+Young,Normal,Low,No,Balanced,Low,No,No
+Young,Obese,Medium,Yes,High Sugar,Low,No,Yes
+Old,Normal,High,No,Balanced,High,Yes,No
+Middle-aged,Obese,Medium,No,Balanced,Normal,No,No
+Old,Overweight,High,No,Balanced,Normal,No,No
+Old,Obese,Low,No,High Fat,Low,No,Yes
+Old,Obese,Low,Yes,High Fat,Normal,No,Yes
+Young,Normal,Medium,No,High Fat,High,No,No
+Young,Normal,High,No,High Fat,Low,No,No
+Old,Normal,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,High Fat,Normal,No,Yes
+Young,Normal,Low,No,Balanced,Low,No,No
+Old,Normal,High,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,Balanced,Normal,Yes,Yes
+Middle-aged,Normal,High,No,High Sugar,Normal,No,No
+Old,Normal,High,No,High Sugar,Normal,No,No
+Old,Obese,Low,Yes,Balanced,Normal,Yes,Yes
+Young,Overweight,Low,No,High Fat,Low,No,No
+Old,Obese,Low,No,Balanced,High,Yes,Yes
+Young,Obese,High,Yes,High Fat,High,No,Yes
+Middle-aged,Obese,High,No,High Fat,High,No,Yes
+Old,Normal,Medium,No,Balanced,High,No,No
+Young,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Overweight,Low,No,Balanced,Low,Yes,Yes
+Middle-aged,Overweight,Low,No,Balanced,High,Yes,Yes
+Young,Overweight,Medium,No,High Fat,Normal,Yes,No
+Young,Normal,Medium,Yes,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,High Fat,Low,Yes,No
+Middle-aged,Overweight,High,No,Balanced,Low,No,No
+Young,Overweight,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Obese,Medium,Yes,High Sugar,Low,No,Yes
+Young,Obese,Medium,No,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Young,Obese,High,No,Balanced,High,No,No
+Young,Overweight,High,Yes,High Fat,Low,No,No
+Old,Overweight,Medium,Yes,High Sugar,High,No,Yes
+Old,Obese,Low,No,High Sugar,Low,Yes,Yes
+Old,Overweight,Medium,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Normal,High,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,High,Yes,High Fat,Normal,No,No
+Old,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Young,Obese,High,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,Low,No,Balanced,High,Yes,Yes
+Young,Obese,High,No,High Sugar,Normal,No,No
+Young,Normal,Low,No,Balanced,High,No,No
+Middle-aged,Obese,Medium,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,High,No,Balanced,Normal,Yes,No
+Middle-aged,Overweight,High,Yes,Balanced,High,Yes,Yes
+Young,Obese,High,No,High Fat,High,No,No
+Old,Obese,Medium,No,Balanced,Normal,Yes,Yes
+Old,Normal,Low,No,High Fat,High,Yes,Yes
+Young,Obese,High,No,High Sugar,Normal,No,No
+Middle-aged,Obese,Low,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Overweight,High,No,High Sugar,Normal,Yes,No
+Young,Obese,Low,No,High Sugar,Normal,Yes,Yes
+Old,Overweight,Medium,Yes,Balanced,Low,No,Yes
+Young,Normal,Medium,No,High Sugar,High,Yes,No
+Young,Overweight,Medium,Yes,Balanced,Low,No,No
+Old,Normal,High,Yes,High Fat,Low,No,No
+Middle-aged,Overweight,Medium,No,High Fat,Low,No,No
+Young,Normal,Low,Yes,High Fat,Low,No,No
+Old,Overweight,Low,Yes,Balanced,High,No,Yes
+Young,Normal,Medium,No,High Sugar,High,No,No
+Middle-aged,Normal,High,Yes,High Sugar,Low,No,No
+Young,Overweight,Medium,Yes,High Fat,High,Yes,Yes
+Old,Overweight,Low,No,High Fat,High,Yes,Yes
+Old,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Obese,Low,No,High Fat,High,Yes,Yes
+Young,Normal,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Young,Obese,Medium,No,Balanced,Normal,No,No
+Young,Obese,Low,Yes,Balanced,Normal,No,Yes
+Old,Obese,Medium,Yes,Balanced,Normal,No,Yes
+Middle-aged,Overweight,Low,No,High Fat,Normal,No,Yes
+Old,Overweight,Low,Yes,High Fat,Low,No,Yes
+Old,Obese,Medium,Yes,Balanced,High,No,Yes
+Middle-aged,Normal,High,No,High Sugar,Low,Yes,No
+Old,Obese,Low,No,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,Medium,No,Balanced,Low,Yes,No
+Old,Obese,High,No,High Sugar,High,No,Yes
+Young,Obese,High,No,High Sugar,Normal,No,No
+Middle-aged,Obese,Medium,Yes,Balanced,Normal,No,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Young,Normal,Medium,No,Balanced,Low,No,No
+Old,Normal,High,No,High Fat,Low,No,No
+Old,Obese,Medium,Yes,Balanced,Low,Yes,Yes
+Young,Normal,Low,Yes,Balanced,Low,No,No
+Young,Normal,High,No,Balanced,Normal,Yes,No
+Middle-aged,Overweight,High,Yes,High Sugar,Normal,Yes,Yes
+Young,Obese,Medium,No,High Sugar,Low,Yes,No
+Middle-aged,Obese,Low,No,High Fat,Normal,Yes,Yes
+Young,Normal,Low,No,High Sugar,Normal,Yes,No
+Old,Overweight,Medium,Yes,High Sugar,High,No,Yes
+Young,Normal,Low,No,Balanced,Normal,No,No
+Middle-aged,Overweight,Low,No,High Sugar,Normal,No,Yes
+Middle-aged,Overweight,High,No,High Fat,Low,Yes,No
+Middle-aged,Normal,Medium,No,Balanced,Low,No,No
+Young,Obese,Low,No,Balanced,Normal,Yes,Yes
+Old,Obese,Medium,No,High Fat,Normal,Yes,Yes
+Old,Overweight,Low,No,Balanced,High,No,Yes
+Old,Obese,Medium,Yes,Balanced,Normal,No,Yes
+Young,Obese,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Overweight,Low,No,Balanced,High,Yes,Yes
+Young,Overweight,Low,No,High Fat,High,No,Yes
+Young,Obese,Medium,No,High Fat,Normal,No,No
+Middle-aged,Overweight,High,Yes,High Fat,Low,Yes,Yes
+Old,Overweight,High,No,Balanced,Low,Yes,No
+Old,Overweight,Low,Yes,High Fat,Low,Yes,Yes
+Young,Overweight,High,No,Balanced,Normal,No,No
+Young,Normal,High,Yes,High Fat,Low,Yes,No
+Old,Overweight,High,Yes,High Fat,High,No,Yes
+Old,Obese,Low,Yes,Balanced,High,Yes,Yes
+Old,Normal,Low,Yes,High Fat,Normal,No,Yes
+Old,Normal,High,No,Balanced,Low,No,No
+Middle-aged,Normal,High,No,Balanced,Low,No,No
+Old,Overweight,Medium,Yes,Balanced,Low,No,Yes
+Old,Obese,Medium,No,Balanced,Low,Yes,Yes
+Old,Overweight,Low,No,High Sugar,High,Yes,Yes
+Old,Overweight,Low,Yes,High Fat,High,No,Yes
+Young,Obese,High,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Obese,Medium,No,Balanced,Normal,No,No
+Middle-aged,Overweight,High,No,High Fat,High,Yes,Yes
+Old,Overweight,High,No,High Sugar,Normal,No,No
+Young,Normal,Low,Yes,High Fat,High,Yes,Yes
+Old,Obese,High,Yes,High Fat,Normal,No,Yes
+Old,Normal,Low,No,High Fat,Low,Yes,Yes
+Young,Obese,Medium,No,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,Balanced,High,Yes,Yes
+Old,Overweight,High,Yes,Balanced,High,Yes,Yes
+Young,Overweight,Low,No,High Fat,Low,No,No
+Middle-aged,Overweight,High,Yes,Balanced,Low,Yes,No
+Young,Obese,Low,No,High Fat,Low,No,No
+Old,Overweight,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,High Sugar,Low,Yes,Yes
+Middle-aged,Overweight,Medium,Yes,High Sugar,Low,No,Yes
+Middle-aged,Obese,Medium,Yes,High Fat,Normal,No,Yes
+Young,Normal,High,No,High Fat,Low,No,No
+Old,Overweight,High,Yes,Balanced,Normal,No,Yes
+Young,Normal,High,Yes,Balanced,Low,Yes,No
+Old,Obese,High,No,High Fat,Normal,Yes,Yes
+Old,Normal,Low,Yes,Balanced,Low,Yes,Yes
+Young,Overweight,Low,No,Balanced,Normal,Yes,No
+Old,Obese,High,Yes,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,Balanced,Low,No,No
+Middle-aged,Obese,Medium,Yes,High Fat,High,Yes,Yes
+Old,Normal,Low,Yes,High Fat,Normal,Yes,Yes
+Old,Overweight,High,Yes,Balanced,Low,No,No
+Old,Normal,Medium,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,Medium,No,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,Yes,Balanced,Normal,No,Yes
+Old,Normal,Low,No,High Fat,Low,No,No
+Middle-aged,Obese,Medium,No,High Sugar,Normal,Yes,Yes
+Old,Obese,Low,Yes,Balanced,Low,No,Yes
+Middle-aged,Normal,Medium,No,High Fat,Normal,No,No
+Middle-aged,Obese,Medium,Yes,High Sugar,High,No,Yes
+Young,Obese,High,No,Balanced,Low,Yes,No
+Middle-aged,Overweight,High,Yes,Balanced,Low,No,No
+Middle-aged,Overweight,High,Yes,High Fat,Normal,No,Yes
+Middle-aged,Obese,Low,Yes,High Sugar,Low,No,Yes
+Old,Overweight,High,No,Balanced,High,No,No
+Middle-aged,Overweight,Medium,Yes,High Sugar,High,No,Yes
+Middle-aged,Overweight,Low,No,High Sugar,Low,No,No
+Middle-aged,Obese,High,No,High Fat,Normal,No,No
+Young,Normal,High,Yes,Balanced,Low,Yes,No
+Young,Overweight,High,Yes,High Sugar,High,No,Yes
+Old,Normal,Low,Yes,High Sugar,Normal,No,Yes
+Old,Overweight,Medium,No,High Sugar,High,No,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,Normal,Yes,Yes
+Middle-aged,Normal,High,No,High Fat,High,Yes,No
+Young,Normal,High,Yes,Balanced,Low,Yes,No
+Young,Normal,Medium,No,High Fat,Low,No,No
+Young,Normal,High,No,Balanced,Normal,Yes,No
+Young,Normal,High,No,High Fat,Normal,No,No
+Middle-aged,Normal,Medium,Yes,High Sugar,Normal,Yes,Yes
+Middle-aged,Obese,High,No,High Sugar,Normal,Yes,Yes
+Middle-aged,Normal,Medium,No,High Sugar,Normal,Yes,No
+Old,Overweight,High,Yes,High Sugar,Normal,Yes,Yes
+Old,Normal,High,No,High Sugar,Low,Yes,No
+Middle-aged,Overweight,High,Yes,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,Low,Yes,Yes
+Young,Obese,Medium,No,High Sugar,Low,No,No
+Old,Overweight,Low,No,High Sugar,Normal,No,Yes
+Young,Normal,Medium,No,High Fat,Low,Yes,No
+Young,Obese,Low,No,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,Yes,Balanced,High,Yes,Yes
+Young,Normal,Low,Yes,High Fat,Normal,No,Yes
+Young,Obese,Low,No,Balanced,High,Yes,Yes
+Old,Obese,Medium,No,Balanced,Low,Yes,Yes
+Old,Overweight,Low,Yes,High Fat,Normal,Yes,Yes
+Middle-aged,Overweight,High,Yes,Balanced,Normal,No,No
+Middle-aged,Obese,Medium,No,Balanced,Low,Yes,No
+Old,Normal,Medium,Yes,Balanced,High,No,Yes
+Young,Obese,High,No,Balanced,Low,No,No
+Old,Obese,Low,Yes,High Sugar,High,No,Yes
+Young,Obese,High,Yes,High Fat,Low,Yes,Yes
+Old,Obese,Low,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Low,Yes,High Fat,Low,Yes,Yes
+Young,Overweight,Low,Yes,Balanced,High,No,Yes
+Middle-aged,Obese,High,Yes,Balanced,High,No,Yes
+Old,Obese,Medium,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,Low,No,No
+Old,Normal,High,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Medium,No,Balanced,Low,Yes,No
+Young,Overweight,Medium,Yes,Balanced,High,No,Yes
+Middle-aged,Overweight,Low,Yes,High Fat,Normal,No,Yes
+Middle-aged,Obese,High,No,Balanced,High,No,No
+Young,Overweight,High,No,Balanced,Normal,Yes,No
+Young,Normal,Medium,Yes,High Fat,High,No,Yes
+Middle-aged,Obese,High,No,Balanced,Normal,Yes,No
+Old,Obese,High,No,High Fat,Low,Yes,Yes
+Middle-aged,Normal,Medium,No,High Fat,High,No,No
+Middle-aged,Obese,Medium,Yes,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,No,High Fat,Low,Yes,No
+Old,Overweight,Medium,No,High Sugar,Normal,No,Yes
+Young,Overweight,High,No,High Fat,Normal,Yes,No
+Middle-aged,Overweight,High,Yes,High Fat,High,No,Yes
+Young,Normal,High,Yes,Balanced,High,No,No
+Young,Overweight,High,Yes,High Sugar,Low,No,No
+Old,Normal,High,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,Low,No,High Sugar,High,Yes,Yes
+Young,Overweight,Low,No,Balanced,Normal,Yes,No
+Young,Normal,High,Yes,High Sugar,Low,No,No
+Old,Overweight,High,Yes,Balanced,High,Yes,Yes
+Middle-aged,Obese,High,Yes,High Sugar,Low,Yes,Yes
+Old,Normal,Medium,No,High Fat,Low,Yes,No
+Old,Normal,Low,No,Balanced,High,Yes,Yes
+Young,Obese,Low,Yes,High Sugar,High,No,Yes
+Young,Overweight,Medium,Yes,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,No,Balanced,Low,Yes,No
+Old,Obese,High,No,High Sugar,Low,Yes,Yes
+Old,Normal,Low,No,Balanced,Normal,No,No
+Middle-aged,Obese,Medium,Yes,High Fat,Normal,No,Yes
+Old,Normal,High,Yes,Balanced,Low,No,No
+Young,Normal,Medium,Yes,High Fat,Normal,No,No
+Young,Normal,High,Yes,High Fat,Normal,Yes,No
+Old,Overweight,Medium,Yes,High Fat,Low,Yes,Yes
+Middle-aged,Normal,Low,Yes,High Fat,High,No,Yes
+Middle-aged,Normal,Low,Yes,High Sugar,Normal,Yes,Yes
+Old,Overweight,High,Yes,High Fat,Normal,No,Yes
+Old,Obese,Low,No,High Sugar,High,No,Yes
+Young,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Normal,Low,No,Balanced,High,Yes,Yes
+Old,Obese,Medium,No,High Fat,Low,Yes,Yes
+Middle-aged,Overweight,High,No,High Fat,Low,No,No
+Old,Overweight,Low,Yes,High Fat,Low,No,Yes
+Young,Obese,High,No,High Sugar,Normal,Yes,No
+Old,Overweight,Medium,Yes,High Sugar,High,Yes,Yes
+Old,Normal,Medium,No,Balanced,Low,No,No
+Middle-aged,Normal,Medium,Yes,High Sugar,Low,No,No
+Old,Normal,Medium,No,High Fat,Normal,Yes,Yes
+Middle-aged,Normal,Low,No,High Sugar,High,Yes,Yes
+Old,Normal,Medium,No,High Sugar,Normal,Yes,Yes
+Young,Obese,High,No,High Fat,Low,No,No
+Middle-aged,Overweight,Low,No,High Sugar,Low,Yes,Yes
+Middle-aged,Overweight,Low,Yes,High Fat,High,Yes,Yes
+Middle-aged,Obese,Low,No,High Sugar,Low,No,Yes
+Middle-aged,Normal,Medium,No,High Fat,Low,No,No
+Old,Normal,Medium,Yes,High Sugar,Low,No,Yes
+Young,Overweight,Low,No,High Fat,Normal,No,No
+Middle-aged,Obese,High,No,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,Balanced,Normal,Yes,No
+Old,Normal,Low,No,High Fat,Normal,No,Yes
+Young,Normal,Medium,Yes,High Fat,Normal,Yes,Yes
+Old,Obese,Medium,Yes,High Fat,Low,No,Yes
+Young,Overweight,Low,No,High Fat,Low,No,No
+Old,Overweight,Medium,No,High Fat,Low,Yes,Yes
+Old,Normal,Medium,Yes,Balanced,Low,No,No
+Young,Obese,Low,No,Balanced,Normal,No,No
+Old,Normal,Low,Yes,High Fat,High,Yes,Yes
+Old,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Middle-aged,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Old,Obese,Low,No,Balanced,High,No,Yes
+Middle-aged,Normal,High,No,High Fat,Low,No,No
+Young,Overweight,Low,Yes,Balanced,Normal,No,Yes
+Old,Overweight,Medium,No,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Overweight,Low,No,High Fat,Low,Yes,Yes
+Young,Obese,Low,No,High Fat,Normal,No,Yes
+Young,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Old,Normal,Medium,No,Balanced,Normal,No,No
+Old,Normal,Low,Yes,High Fat,High,No,Yes
+Young,Normal,Low,No,Balanced,High,Yes,No
+Middle-aged,Obese,High,No,Balanced,High,No,No
+Middle-aged,Obese,High,No,Balanced,Low,Yes,No
+Old,Obese,High,No,High Fat,Normal,No,Yes
+Middle-aged,Overweight,Low,No,High Sugar,Normal,Yes,Yes
+Young,Obese,Medium,No,High Fat,High,No,Yes
+Middle-aged,Overweight,Medium,No,High Fat,Normal,No,No
+Young,Overweight,Medium,Yes,Balanced,Normal,Yes,Yes
+Middle-aged,Overweight,Medium,No,Balanced,High,Yes,Yes
+Young,Obese,Low,No,High Sugar,High,Yes,Yes
+Old,Normal,Medium,Yes,High Fat,High,No,Yes
+Young,Normal,Low,No,Balanced,Low,Yes,No
+Old,Overweight,High,Yes,High Sugar,Normal,No,Yes
+Young,Overweight,Medium,No,Balanced,Low,Yes,No
+Old,Obese,Low,Yes,High Sugar,Normal,Yes,Yes
+Old,Obese,High,No,High Fat,High,No,Yes
+Young,Overweight,High,Yes,Balanced,High,Yes,Yes
+Middle-aged,Normal,Medium,No,Balanced,Low,No,No
+Old,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Normal,High,No,High Fat,Low,No,No
+Young,Normal,Low,No,High Sugar,Low,Yes,No
+Middle-aged,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Young,Obese,Low,Yes,High Fat,High,Yes,Yes
+Old,Normal,Medium,No,High Fat,Low,No,No
+Young,Obese,Low,Yes,Balanced,Low,No,Yes
+Middle-aged,Normal,Low,No,High Fat,High,Yes,Yes
+Young,Overweight,Low,No,High Sugar,Low,No,No
+Old,Obese,Low,Yes,High Fat,Normal,Yes,Yes
+Young,Overweight,High,No,High Fat,Low,Yes,No
+Old,Obese,Medium,Yes,High Fat,Normal,No,Yes
+Young,Obese,Medium,No,High Sugar,Normal,Yes,Yes
+Young,Overweight,Medium,Yes,High Fat,Low,Yes,Yes
+Young,Obese,High,No,High Fat,High,Yes,Yes
+Middle-aged,Normal,Low,No,High Fat,Low,Yes,No
+Old,Obese,Medium,No,High Fat,Low,Yes,Yes
+Middle-aged,Obese,Medium,Yes,Balanced,High,No,Yes
+Old,Obese,High,No,High Sugar,High,Yes,Yes
+Young,Overweight,High,No,High Fat,Normal,Yes,No
+Old,Overweight,High,No,High Fat,Normal,No,No
+Old,Normal,Medium,No,High Fat,Normal,Yes,Yes
+Young,Obese,Medium,Yes,High Sugar,High,Yes,Yes
+Middle-aged,Overweight,High,No,High Sugar,Low,No,No
+Old,Normal,High,No,High Fat,High,Yes,Yes
+Middle-aged,Normal,High,Yes,High Sugar,Low,Yes,No
+Old,Normal,Medium,No,Balanced,High,Yes,Yes
+Middle-aged,Overweight,Low,Yes,High Sugar,High,No,Yes
+Old,Overweight,Medium,Yes,High Fat,Normal,No,Yes
+Old,Overweight,Medium,No,High Sugar,Normal,No,Yes
+Young,Normal,Medium,No,Balanced,Normal,No,No
+Middle-aged,Normal,Medium,Yes,Balanced,Low,No,No
+Middle-aged,Normal,High,No,High Fat,Normal,Yes,No
+Young,Overweight,Medium,No,High Fat,Low,No,No
+Young,Overweight,High,No,Balanced,Low,No,No
+Middle-aged,Overweight,Low,Yes,High Fat,Normal,No,Yes
+Young,Obese,Low,No,High Fat,High,Yes,Yes
+Young,Normal,High,No,Balanced,Normal,Yes,No
+Old,Normal,Medium,Yes,High Sugar,Normal,No,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,High,No,Yes
+Old,Obese,Medium,Yes,Balanced,Low,No,Yes
+Middle-aged,Normal,Low,No,Balanced,High,No,No
+Old,Obese,Medium,Yes,High Sugar,Low,Yes,Yes
+Old,Obese,High,No,Balanced,Low,Yes,No
+Young,Overweight,High,Yes,Balanced,High,No,No
+Young,Normal,Low,Yes,Balanced,Low,No,No
+Middle-aged,Normal,Medium,No,Balanced,High,No,No
+Old,Normal,Medium,Yes,Balanced,Normal,No,Yes
+Young,Normal,Low,Yes,High Sugar,Low,No,No
+Young,Normal,High,No,High Fat,Normal,Yes,No
+Old,Overweight,Medium,No,Balanced,High,Yes,Yes
+Old,Overweight,Medium,No,High Fat,Low,Yes,Yes
+Middle-aged,Obese,Medium,No,High Fat,Normal,No,Yes
+Middle-aged,Obese,High,Yes,High Fat,Low,No,Yes
+Old,Normal,High,No,High Fat,High,No,No
+Young,Obese,High,Yes,High Sugar,Normal,No,Yes
+Old,Obese,Low,No,High Sugar,Normal,No,Yes
+Young,Obese,Low,No,High Sugar,Normal,No,Yes
+Middle-aged,Obese,Low,Yes,Balanced,High,No,Yes
+Old,Overweight,High,No,High Sugar,Low,No,No
+Old,Normal,High,Yes,Balanced,Normal,Yes,Yes
+Middle-aged,Normal,Low,No,High Fat,High,Yes,Yes
+Old,Normal,High,No,Balanced,High,Yes,No
+Old,Obese,Low,Yes,High Sugar,High,Yes,Yes
+Old,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Young,Overweight,Low,No,High Fat,Normal,No,No
+Middle-aged,Overweight,Low,Yes,Balanced,High,Yes,Yes
+Middle-aged,Overweight,Low,No,High Fat,Low,Yes,Yes
+Middle-aged,Normal,High,Yes,Balanced,Normal,No,No
+Young,Normal,Medium,No,Balanced,Low,Yes,No
+Young,Overweight,High,Yes,Balanced,High,No,No
+Middle-aged,Overweight,Low,No,High Fat,High,No,Yes
+Old,Obese,High,Yes,High Sugar,High,No,Yes
+Young,Overweight,Medium,Yes,High Sugar,Normal,Yes,Yes
+Old,Overweight,Low,Yes,High Sugar,High,Yes,Yes
+Young,Normal,High,No,High Fat,Normal,Yes,No
+Old,Obese,Low,No,High Fat,Normal,No,Yes
+Old,Overweight,Low,No,High Fat,Normal,Yes,Yes
+Old,Overweight,High,Yes,Balanced,Low,Yes,Yes
+Young,Overweight,High,Yes,High Sugar,High,No,Yes
+Middle-aged,Normal,Medium,Yes,High Fat,Normal,No,Yes
+Young,Overweight,Low,No,Balanced,Normal,No,No
+Young,Overweight,High,No,Balanced,High,Yes,No
+Young,Obese,High,No,High Sugar,Normal,Yes,No
+Old,Overweight,Medium,No,Balanced,Normal,No,No
+Young,Normal,Low,Yes,High Fat,High,Yes,Yes
+Old,Normal,High,No,High Fat,Low,No,No
